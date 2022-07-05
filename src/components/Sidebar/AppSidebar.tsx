@@ -25,12 +25,20 @@ export default function AppSidebar({ sidebarVisible, toggleSidebar} : any) {
   const hideSidebar = () => {
     toggleSidebar(false)
   }
-  const onRedirect = () => {
+
+  const onRedirect = (data?:any) => {
     hideSidebar();
+    if(data){
+      sessionStorage.removeItem("scope");
+      sessionStorage.removeItem("module");
+      sessionStorage.removeItem("selectedModule");
+      const event = new CustomEvent('reLoadDashboard');
+      window.dispatchEvent(event);
+    }
   }
   
   return (
-    <Sidebar visible={sidebarVisible} onHide={hideSidebar}>
+    <Sidebar visible={sidebarVisible} onHide={onRedirect}>
     <Box
         sx={{
           "& > :not(style)": {
@@ -45,7 +53,7 @@ export default function AppSidebar({ sidebarVisible, toggleSidebar} : any) {
             <Paper className="sidebar-container">
                 <MenuList>
                   <MenuItem>
-                    <NavLink className="cbc-link" to="/" onClick={onRedirect}>
+                    <NavLink className="cbc-link" to="/" onClick={() => onRedirect('1')}>
                       <ListItemIcon>
                         <DeveloperBoardOutlinedIcon
                           fontSize="medium"
