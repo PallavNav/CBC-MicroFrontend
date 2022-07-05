@@ -28,7 +28,7 @@ export default function AppSidebar({ sidebarVisible, toggleSidebar} : any) {
 
   const onRedirect = (data?:any) => {
     hideSidebar();
-    if(data){
+    if(data === '1'){
       sessionStorage.removeItem("scope");
       sessionStorage.removeItem("module");
       sessionStorage.removeItem("selectedModule");
