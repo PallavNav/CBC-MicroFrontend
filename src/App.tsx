@@ -1,25 +1,20 @@
-import React from 'react';
-import logo from './logo.svg';
-import './App.css';
+//import "primereact/resources/themes/bootstrap4-light-blue/theme.css";  //theme
+import "primereact/resources/themes/md-light-indigo/theme.css"; //theme
+import "primereact/resources/primereact.min.css"; //core css
+import "primeicons/primeicons.css"; //icons
+
+import "./App.scss";
+import RouterSection from "./routes/routes";
+import LoadingSpinner from "./components/Spinner/Spinner";
+import { Suspense } from "react";
+
+import "./assets/style.scss";
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.tsx</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <Suspense fallback={<LoadingSpinner />}>
+      <RouterSection></RouterSection>
+    </Suspense>
   );
 }
 

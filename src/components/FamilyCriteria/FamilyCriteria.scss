@@ -1,0 +1,58 @@
+.text-color {
+  color: #b8b8b8 !important;
+}
+.MuiContainer-root {
+  padding: 0px !important;
+}
+
+.css-1sqp35t-MuiPaper-root.dz-location {
+  margin: 0px !important;
+  min-width: 40% !important;
+  width: 40%;
+  box-shadow: none;
+}
+.css-1sqp35t-MuiPaper-root.dz-criteria {
+  margin: 0px !important;
+  min-width: 60% !important;
+  width: 60%;
+  box-shadow: none;
+  .MuiAutocomplete-tag {
+    display: none;
+  }
+}
+
+.dz-selected-list {
+  .dz-list {
+    height: 100px;
+    overflow: hidden;
+    overflow: auto;
+  }
+  .css-6672cz-MuiTypography-root {
+    color: rgba(0, 0, 0, 0.6);
+    margin: 10px 0px;
+  }
+  .css-w4z10b-MuiStack-root {
+    margin-bottom: 5px;
+  }
+  .css-ddcskb-MuiButtonBase-root-MuiChip-root {
+    height: 19px;
+  }
+  .css-6od3lo-MuiChip-label {
+    padding-left: 5px;
+    padding-right: 8px;
+  }
+  .MuiChip-deleteIcon {
+    margin: 0 2px 0 -6px !important;
+    font-size: 12px !important;
+  }
+
+  .css-1kp91o4-MuiFormLabel-root-MuiInputLabel-root{
+    overflow:visible !important;
+  }
+
+  .css-1laqsz7-MuiInputAdornment-root {
+    position: absolute !important;
+    right: 9px !important;
+}
+
+}

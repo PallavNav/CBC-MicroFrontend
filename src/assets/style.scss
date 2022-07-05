@@ -1,0 +1,88 @@
+.create-config-form-container{
+    .single-field{
+        display: inline-block;
+        width: 50%;
+        padding: 20px 7% 5px 0;
+    }
+    .MuiGrid-item{
+        max-width: 280px !important;
+        min-width : 120px !important;
+    }
+    .MuiFormControl-root{
+        width: 100%;
+    }
+    .css-v6jo4g-MuiAutocomplete-root{
+        width:100%
+    }
+}
+
+.both-config-list-box{
+    background-color: #fff;
+    height: 647px;
+    position: relative;
+    .collapse-expand-icon-box{
+        display: inline-block;
+        position: absolute;
+        padding: 5px;
+    }
+    .config-tab-box{
+        width: 100%;
+        display: inline-block;
+        padding: 5px 0px 5px 10px;
+        .action-bar-box{
+            padding: 5px 10px;
+            float: right;
+        }
+    }
+    .config-list-box {
+        width: 100%;
+        text-align: center;
+        padding-top: 0px;
+        .p-disabled{
+            // opacity: unset !important;
+            // .p-column-title{
+            //     opacity: 0.38;
+            // }
+        }
+    }
+}
+.discipline-list-box{
+    height: 100%;
+    min-height: 619px;
+    background: #fff;
+}
+.cbc-label {
+    display:inline-block;
+}
+
+.p-datatable {
+    font-family: "MB Corpo S Text";
+    color: rgba(0, 0, 0, 0.87);
+    line-height: 24px;
+    font-weight: 400;
+    font-size: 0.875rem;
+    .p-datatable-thead{
+        th{
+            padding: 8px 1rem !important;
+            font-weight: 600 !important;
+        }
+    }
+    .p-datatable-tbody.p-virtualscroller-content{
+        min-height: 90% !important;
+    }
+    .p-datatable-tbody{
+        tr{
+            td, th{
+                padding: 8px 1rem;
+            }
+        }
+        tr.p-highlight {
+            color: rgba(0, 0, 0, 0.87);
+            background: #BDD7EE;
+        }
+    }
+}
+
+.vehicle-group-timeline-box{
+    padding: 10px 15px;
+}

@@ -1,0 +1,29 @@
+.sidebar-container{
+   
+  box-shadow: none !important; 
+  
+  .MuiMenuItem-root{
+      padding: 0;
+  }
+  .cbc-link{
+      text-decoration: none !important;
+      color: inherit !important;
+      display: inline-flex;
+      width: 100%;
+      align-items: center;
+      padding: 15px 10px;
+      .css-1w84mux-MuiSvgIcon-root{
+          color: unset !important;
+      }
+  }
+  .cbc-link.active{
+      background: rgba(0, 120, 214, 0.08) !important;
+      border-left: 3px solid;
+  }
+}
+
+.p-sidebar-left{
+    .p-sidebar{
+        width: 18rem;
+    }
+}

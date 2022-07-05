@@ -1,0 +1,42 @@
+.p-carousel-indicator > button {
+    display: none !important;
+  }
+  
+  .css-1auv280-MuiTypography-root {
+    text-align: center;
+    cursor: pointer;
+  }
+  
+  .p-carousel-container {
+    place-items: center !important;
+    margin: 0% 30% 20% 10% !important;
+  }
+  
+  .primary-selected {
+    background-color: #4d80d8 !important;
+    color: white !important;
+    border-top-left-radius: 30px !important;
+    border-bottom-left-radius: 30px !important;
+  }
+  
+  .secondary-selected {
+    background-color: #4d80d8 !important;
+    color: white !important;
+    border-top-right-radius: 30px !important;
+    border-bottom-right-radius: 30px !important;
+  }
+  
+  .last-selected {
+    background-color: #4d80d8 !important;
+    color: white !important;
+    border-radius: 30px !important;
+  }
+  
+  .main-container {
+    padding: 0% 0% 0% 0% !important;
+  }
+  
+  .layout-main-container {
+    background-color: white !important;
+  }
+  

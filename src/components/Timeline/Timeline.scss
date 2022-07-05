@@ -1,0 +1,142 @@
+
+
+.timeline-item-content .circle {
+    background-color: #fff;
+    border: 3px solid #e17b77;
+    border-radius: 50%;
+    position: absolute;
+    top: calc(50% - 10px);
+    right: -40px;
+    width: 20px;
+    height: 20px;
+    z-index: 100;
+}
+
+// .timeline-item:nth-child(odd) .timeline-item-content .circle {
+//     right: auto;
+//     left: -40px;
+// }
+
+// .timeline-header{
+//     .css-a9rcme{
+//         bottom: 0;
+//         left: 0;
+//     }
+// }
+
+// Horizontal Timeline
+.timeline {
+  margin: 50px 60px;
+  height: 4px;
+  background-color: #ccc;
+}
+.timeline-progress {
+	width: 100%;
+	height: 100%;
+	background-color: orange;
+}
+.timeline-items {
+	margin-left: 35px;
+	margin-right: 35px;
+	margin-top: 0;
+	display: flex;
+	justify-content: space-between;
+}
+.timeline-item-container {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    height:80px;
+    // margin: 40px 0;
+
+}
+.timeline-item-container::after {
+	background-color: #cccccc;
+    content: '';
+    position: absolute;
+    left: calc(50% - 2px);
+    width: 4px;
+    height: 100%;
+}
+
+.timeline-item {
+	position: relative;
+    top: -8px;
+}
+
+// .timeline-item::before {
+// 	content: '';
+// 	width: 20px;
+// 	height: 20px;
+// 	background-color: #ccc;
+// 	display: block;
+// 	border-radius: 100%;
+// }
+// .timeline-item::after {
+// 	content: '';
+// 	width: 20px;
+// 	height: 20px;
+// 	background-color: #ccc;
+// 	display: block;
+// 	border-radius: 100%;
+// }
+.timeline-content {
+	position: absolute;
+	top: -55px;
+	left: 50%;
+	transform: translateX(-50%);
+	// background-color: #ddd;
+	width: 100px;
+	// padding: 5px 10px;
+	border-radius: 5px;
+	text-align: center;
+}
+ .timeline-content .circle {
+    background-color: #ccc;
+    border: 3px solid #cccccc;
+    border-radius: 50%;
+    position: absolute;
+    top: calc(50% - -45px);
+    right: 40px;
+    width: 20px;
+    height: 20px;
+    z-index: 100;
+}
+.css-17sy1dn-MuiTableCell-root .circle {
+    background-color: rgba(152, 150, 150, 0.879);
+    border: 3px solid #cccccc;
+    border-radius: 50%;
+    position: absolute;
+    top: calc(50% - -45px);
+    right: 40px;
+    width: 20px;
+    height: 20px;
+    z-index: 100;
+}
+.MuiTableCell-root {
+    border-right: 1px solid #ccc;
+    border-collapse: collapse;
+}
+
+.circle {
+    margin-left: -47px;
+    position: absolute;
+    top: 33px;
+ 
+  }
+.css-1db085k-MuiSvgIcon-root{
+    color: #b3b0b0!important;
+} 
+.group-list {
+    border-bottom: none !important;
+}
+#cellWidth{
+    background: linear-gradient(to right, white 75%,#E8E8E8 25%)!important;
+}
+.css-18fbbn6-MuiTypography-root{
+    padding-left: 33px;
+}
+.css-1qgve41-MuiTypography-root{
+   font-size: 14px!important;
+    padding-left: 33px;
+}

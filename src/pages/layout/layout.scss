@@ -1,0 +1,23 @@
+@import '../../styles/globalStyle.scss';
+.main-container {
+    padding:10px 10px 0px 10px;
+    width: 100%;
+    .child-container{
+        min-height: 500px;
+        background-color: #fff;
+        display: inline-block;
+        width: 100%;
+    }
+}
+.hide-main {
+    // width: 100%;
+     transition: margin-left 0.3s;
+    // margin-left: $sidebar-expanded-width;
+    
+}
+
+.expand-main {
+    transition: margin-left 0.3s;
+    margin-left:0;
+    
+}

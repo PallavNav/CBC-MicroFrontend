@@ -1,0 +1,29 @@
+.mr-rt-2{
+    margin-right: 20px;
+}
+.p-toolbar {
+    background: #fff;
+    border-radius: 0;
+    margin-bottom: 20px;
+}
+
+.p-steps .p-steps-item .p-menuitem-link:not(.p-disabled):focus{
+    box-shadow: none !important;
+    background: transparent !important;
+}
+
+.p-steps .p-steps-item .p-menuitem-link .p-steps-number{
+    background: #fff;
+}
+.p-steps .p-steps-item.p-highlight .p-menuitem-link .p-steps-number{
+    background: #007bff;
+} 
+.dc-create-step-container{
+    margin-bottom: 30px;
+}
+.dc-create-step{
+    padding: 0 20px;
+}
+.dc-create-step .p-listbox{
+    min-height: 315px;
+}
