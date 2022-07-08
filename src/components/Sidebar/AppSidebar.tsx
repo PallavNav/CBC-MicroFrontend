@@ -66,19 +66,6 @@ export default function AppSidebar({ sidebarVisible, toggleSidebar} : any) {
                     </NavLink>
                   </MenuItem>
                   <MenuItem>
-                    <NavLink className="cbc-link" to="/calender" onClick={onRedirect}>
-                      <ListItemIcon>
-                        <CalendarMonthOutlinedIcon
-                          fontSize="medium"
-                          sx={{ color: "#e0f2f9" }}
-                        />
-                      </ListItemIcon>
-                      <ListItemText className="sidebar-menu-item">
-                        {langTranslate("calendar")}
-                      </ListItemText>
-                    </NavLink>
-                  </MenuItem>
-                  <MenuItem>
                     <NavLink className="cbc-link" to="/disciplineconfiguration" onClick={onRedirect}>
                       <ListItemIcon>
                         <SettingsIcon
