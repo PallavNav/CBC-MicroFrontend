@@ -15,7 +15,7 @@ const Dashboard = () => {
     >
       {" "}
       <Typography variant="h2" gutterBottom component="div">
-        {langTranslate("Dashboard")}
+        CBC Dashboard
       </Typography>
     </div>
   );
